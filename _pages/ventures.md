@@ -1,6 +1,6 @@
 ---
 layout: page
-title: other ventures
+title: other venture(s)
 permalink: /ventures/
 description: shenanigans and side quests outside of work.
 nav: true
