@@ -1,0 +1,148 @@
+# The burger list page (_pages/burgers.md).
+# podium: top three, best first. "name" must match an entry under "tried" so the card links to its review.
+# tried: places I have been, in the order I keep them. "note" is optional.
+# to_try: places still on the list.
+
+podium:
+  - name: Guerilla Diner
+  - name: Beyond Burger
+  - name: Original Burger Co.
+
+tried:
+  - name: Holy Moly
+    note: Pretty okay smash burgers, tried a couple of different ones going by ratings. Decent enough, nothing crazy.
+  - name: TAB
+    note: Pretty good fried chicken burger.
+  - name: Fat Smash
+    note: Really great burgers. I think they are cloud only and delivery only, which is sad because I love the dine-in experience of any burger. Tried the Fat Smash and Oklahoma Onion. Juicy patties with great sauces. There is sauce customisation available but I went with the normal fat sauce mustard. Oklahoma is really good, better than Fat Smash. The fat sauce is also really good as a dip.
+  - name: California Burger Village
+    note: Bad.
+  - name: Breads and Banter
+    note: Tried the fried chicken burger, alright.
+  - name: Brisket and Chops
+    note: Service was absolutely ahh. Cold food was served. We sent it back. I feel it’s a bit overhyped even taste wise.
+  - name: Al Dazz
+    note: I mean why not. They have much better stuff on the menu so don’t order the burger please. But it’s an ok burger.
+  - name: Smash Guys
+    note: Mid and overhyped. I was so excited for this one. Mid af everything.
+  - name: Guerilla Diner
+    note: Got a reservation on the 2nd try. Best burger yet, no cap. Tried literally all the beef and chicken burgers along with lamb birria and pork tacos. Pork tacos are fire. Oklahoma Onion is the best in business. Better than Originals or Beyond.
+  - name: Howlers Truck
+    note: Tried the regular Howler burger, just a normal chicken burger with sauce, lettuce and a fried patty. I think I like it more than Kried lol. Also tried the Nashville chicken burger (liked it better than the regular). Loaded fries are also pretty good. Bun is ok tho.
+  - name: Kried Food Truck, JP Nagar
+    note: Was very excited for this one due to the amount it’s covered on social media. Good fried burgers. Not worth the hype and wait. You would get better at Leon or even KFC. Bun is bomb.
+  - name: Neon Market
+    note: Didn’t know they had burgers. Tried the Godfather, pretty good. Chicken burgers better tho.
+  - name: Lavonne Cafe
+    note: Really good, hated the lettuce in the middle. But the size and the taste made up for it. Not in the big leagues, but if u r craving a burger can’t go wrong. Tried the double buff.
+  - name: Beyond Burger
+    note: Burger took 40 minutes to come, and even then I had to call the waitress/floor manager and tell her. Tried the Swiss cheese burger. Pretty motherfucking good. Went again, tried the brisket whopper (pretty good, great pairing with pickles), animal fries, Asian slaw (great for a chicken burger), birria (really fucking good), Nashville tenders (ok), hot dog (really good). Swiss cheese remains at the top.
+  - name: Gabbar Chai
+    note: Surprisingly good.
+  - name: Cafe Here and Now
+    note: Fully loaded, tastes amazing. Really underrated imo, tried the Hickory Dickory Shock and B4 burgers. Both were great.
+  - name: Rasta Cafe
+    note: Surprisingly amazing, would drive again.
+  - name: The Only Place
+    note: Beautiful no-nonsense meaty af burger.
+  - name: Cafe Noir
+    note: Pretty good, lil expensive but taste is nice. Worse than Smokehouse Deli.
+  - name: Little White Kitchen
+    note: Bun was meh but meat was good, overall fine.
+  - name: Arlos
+    note: First time it didn’t really strike me as that great. Second time it grew on me. Definitely don’t like those carrots.
+  - name: Good Flippin' Burgers
+    note: Okayish.
+  - name: Chili's
+    note: Generic pub burger but tastes really good.
+  - name: Easybites
+    note: Okayish, loaded fries are good for the price.
+  - name: Bigguys
+    note: Meh.
+  - name: Nashville Fried Chicken
+    note: Good, little acquired.
+  - name: Boss Burger
+    note: Really fucking great burgers. Bun is ok, meat and all is crazy.
+  - name: Original Burger Co.
+    note: Better than Burger Seigneur, best burger yet. The Kalyan Nagar one is better than Sarjapur.
+  - name: Jethros
+    note: Crazy ass no-nonsense meat and bun burgers. Tried it some 2-3 times again, still crazy. Has to be the most different burger I have tasted.
+  - name: The JukeBox
+    note: Average burger, if u r very hungry. Chicken straganooffff is the best.
+  - name: Smokehouse Deli
+    note: Amazing burgers. Tried the oregano chicken something, big ass juicy burger with fries and onion rings. Okay ROI.
+  - name: Smallys
+    note: Have eaten here once, but sadly it has closed down. From memory it was some chilli chicken burger, and it was really good.
+  - name: Simon
+    note: Delicious burgers. Tried the combo burger, it was simply amazing. Great ROI.
+  - name: The High Joint
+    note: The best bun. Tried the buffalo sauce burger, taste was good but I think the sauce choice was wrong. Other burgers would be better I feel. Good ROI.
+  - name: Sankys
+    note: Pretty amazing burgers, great ROI.
+  - name: Chicking
+  - name: Socials
+    note: Don’t remember, was drunk.
+  - name: Biggies
+    note: Used to like, now not so much.
+  - name: Hole in the Wall
+    note: Good.
+  - name: Burgerama
+    note: Ok.
+  - name: FreshMenu
+    note: Not good.
+  - name: Plan B
+    note: VV sexy af.
+  - name: Buffalo Wild Wings
+    note: Sexy af. Tried the buffalo sauce burger, really good. Terrible ROI.
+  - name: Truffles
+    note: Doesn’t qualify as burgers.
+  - name: Burger Seigneur
+    note: Best in the list along with Leon. Bad ROI.
+  - name: Wendy's
+    note: KFC-like.
+  - name: Meat and Eat
+    note: Fine.
+  - name: Five Star
+    note: Bad.
+  - name: Burger King
+    note: Moody.
+  - name: McD
+    note: Meh.
+  - name: KFC
+    note: Usual good burgers.
+  - name: Byg Brewski
+    note: Bad.
+  - name: Louis
+    note: Pretty fucking meh. Retried, still meh.
+  - name: Leon
+    note: Pretty fucking great.
+  - name: Mr Phillys
+    note: Better than Leon.
+  - name: Seoul Burgers and Shakes
+    note: Ok, nothing great.
+
+to_try:
+  - Hard Rock Cafe
+  - Between Your Buns
+  - Peppa Zzing
+  - Basco and Fry
+  - Krock Burger
+  - Backer and Charlie
+  - Burger Singh
+  - Cottage Loaf
+  - Sandos
+  - Once Upon a Flame
+  - Qwik Bytes, HSR HO Street
+  - Downtown Fast Food Joint, Mysore
+  - Windmills (beef burger)
+  - Just Loaf
+  - Middle Room
+  - Chicbun
+  - Burgerman
+  - Krust
+  - Bunco
+  - The Burgery
+  - The Ramly Burger
+  - Smacznego
+  - Johnnydips
+  - Midwest Burgers

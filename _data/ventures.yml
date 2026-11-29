@@ -1,6 +1,7 @@
 # Entries on the "other venture(s)" page (_pages/ventures.md), in this order.
+# url: a site path such as /ventures/burgers/ (opens in the same tab) or a full https:// link (opens in a new tab).
 # Leave url empty to show a "coming soon" badge instead of a link.
 - title: burger list
   emoji: "🍔"
-  blurb: every burger I try, rated.
-  url: ""
+  blurb: every burger I try, reviewed.
+  url: /ventures/burgers/

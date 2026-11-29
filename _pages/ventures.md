@@ -19,7 +19,11 @@ _styles: |
 <div class="venture-list">
   {% for v in site.data.ventures %}
     {% if v.url and v.url != "" %}
-      <a class="venture-card" href="{{ v.url }}" target="_blank" rel="noopener noreferrer">
+      {% if v.url contains "://" %}
+        <a class="venture-card" href="{{ v.url }}" target="_blank" rel="noopener noreferrer">
+      {% else %}
+        <a class="venture-card" href="{{ v.url | relative_url }}">
+      {% endif %}
     {% else %}
       <div class="venture-card">
     {% endif %}
