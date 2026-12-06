@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "remote-connector"
-importance: 6
+importance: 8
 status: ""
 stack: [Go, Networking, Concurrency]
 github: https://github.com/abhiraj2/remote-connector

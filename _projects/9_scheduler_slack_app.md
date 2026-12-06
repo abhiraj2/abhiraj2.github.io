@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "scheduler-slack-app"
-importance: 7
+importance: 9
 status: ""
 stack: [Node.js, Slack API]
 github: https://github.com/abhiraj2/scheduler-slack-app

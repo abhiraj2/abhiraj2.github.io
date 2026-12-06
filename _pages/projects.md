@@ -16,7 +16,7 @@ _styles: |
   .project-status { font-size: 0.75rem; font-weight: 500; padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px solid var(--global-theme-color); color: var(--global-theme-color); white-space: nowrap; }
   .project-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; font-size: 0.8rem; }
   .project-tag { padding: 0.05rem 0.5rem; border-radius: 4px; background: var(--global-code-bg-color); color: var(--global-text-color); }
-  .project-link { margin-left: auto; white-space: nowrap; }
+  .project-links { margin-left: auto; display: inline-flex; gap: 0.9rem; white-space: nowrap; }
 ---
 
 {% assign sorted_projects = site.projects | sort: "importance" %}
@@ -35,10 +35,17 @@ _styles: |
         {% for tag in project.stack %}
           <span class="project-tag">{{ tag }}</span>
         {% endfor %}
-        {% if project.github %}
-          <a class="project-link" href="{{ project.github }}"><i class="fa-brands fa-github"></i> Code</a>
-        {% elsif project.paper %}
-          <a class="project-link" href="{{ '/publications/' | relative_url }}"><i class="fa-solid fa-file-lines"></i> Paper</a>
+        {% if project.live or project.github or project.paper %}
+          <span class="project-links">
+            {% if project.live %}
+              <a href="{{ project.live }}" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+            {% endif %}
+            {% if project.github %}
+              <a href="{{ project.github }}"><i class="fa-brands fa-github"></i> Code</a>
+            {% elsif project.paper %}
+              <a href="{{ '/publications/' | relative_url }}"><i class="fa-solid fa-file-lines"></i> Paper</a>
+            {% endif %}
+          </span>
         {% endif %}
       </div>
     </section>

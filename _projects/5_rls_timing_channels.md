@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "RLS Timing-Channel Attacks"
-importance: 3
+importance: 5
 status: "Ongoing research"
 stack: [Database Security, Side Channels]
 ---
