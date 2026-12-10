@@ -5,3 +5,7 @@
   emoji: "🍔"
   blurb: every burger I try, reviewed.
   url: /ventures/burgers/
+- title: top 10 movies
+  emoji: "🎬"
+  blurb: the ten I keep coming back to.
+  url: /ventures/movies/
