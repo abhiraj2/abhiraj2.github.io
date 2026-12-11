@@ -1,0 +1,69 @@
+# The top 10 movies page (_pages/movies.md), shown in this order.
+# posters: image names under /assets/img/movies/ (250x375 JPEG). A second poster is drawn stacked behind the first.
+# quote / by: an iconic line and who says it. Both optional; leave quote out to show no line.
+
+- title: Parasite
+  year: 2019
+  director: Bong Joon Ho
+  posters: [parasite.jpg]
+  quote: You know what kind of plan never fails? No plan at all.
+  by: Kim Ki-taek
+
+- title: Sore
+  year: 2025
+  director: Yandy Laurens
+  posters: [sore.jpg]
+
+- title: The Shawshank Redemption
+  year: 1994
+  director: Frank Darabont
+  posters: [shawshank.jpg]
+  quote: Get busy living, or get busy dying.
+  by: Andy Dufresne
+
+- title: Children of Men
+  year: 2006
+  director: Alfonso Cuarón
+  posters: [children-of-men.jpg]
+  quote: Very odd, what happens in a world without children's voices.
+  by: Miriam
+
+- title: Moon
+  year: 2009
+  director: Duncan Jones
+  posters: [moon.jpg]
+  quote: GERTY, we're not programmed. We're people.
+  by: Sam Bell
+
+- title: About Time
+  year: 2013
+  director: Richard Curtis
+  posters: [about-time.jpg]
+  quote: We're all travelling through time together, every day of our lives. All we can do is do our best to relish this remarkable ride.
+  by: Tim Lake
+
+- title: Hridayam
+  year: 2022
+  director: Vineeth Sreenivasan
+  posters: [hridayam.jpg]
+
+- title: Green Book
+  year: 2018
+  director: Peter Farrelly
+  posters: [green-book.jpg]
+  quote: You never win with violence. You only win when you maintain your dignity.
+  by: Don Shirley
+
+- title: Knives Out
+  year: 2019
+  director: Rian Johnson
+  posters: [knives-out.jpg]
+  quote: My house. My rules. My coffee.
+  by: Marta Cabrera
+
+- title: Gangs of Wasseypur I & II
+  year: 2012
+  director: Anurag Kashyap
+  posters: [gow-1.jpg, gow-2.jpg]
+  quote: Baap ka, dada ka, bhai ka, sabka badla lega re tera Faizal.
+  by: Faizal Khan
