@@ -13,6 +13,8 @@
   year: 2025
   director: Yandy Laurens
   posters: [sore.jpg]
+  quote: If I had to live ten thousand lives, I would always choose you.
+  by: Sore
 
 - title: The Shawshank Redemption
   year: 1994
@@ -46,13 +48,15 @@
   year: 2022
   director: Vineeth Sreenivasan
   posters: [hridayam.jpg]
+  quote: If I had forgiven you, would we still be together?
+  by: Darshana
 
 - title: Green Book
   year: 2018
   director: Peter Farrelly
   posters: [green-book.jpg]
-  quote: You never win with violence. You only win when you maintain your dignity.
-  by: Don Shirley
+  quote: Anyone can sound like Beethoven. But your music, what you do, only you can do that.
+  by: Tony Vallelonga
 
 - title: Knives Out
   year: 2019
