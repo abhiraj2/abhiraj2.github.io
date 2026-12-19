@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "YaKT (Yet Another KRaft)"
-importance: 7
+importance: 9
 status: ""
 stack: [Python, FastAPI, Raft]
 github: https://github.com/abhiraj2/YaKT
