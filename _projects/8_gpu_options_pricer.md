@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "GPU Options Pricer"
-importance: 6
+importance: 8
 status: ""
 stack: [C++20, Apple Metal, GPU Kernels, Monte Carlo]
 github: https://github.com/abhiraj2/options-pricing-engine
